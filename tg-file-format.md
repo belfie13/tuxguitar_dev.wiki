@@ -16,7 +16,8 @@
 - header
   - song metadata
 - track
-- instrument
+  - header
+  - instrument
 - staff/tablature specific
     - tuning
     - note-string map
